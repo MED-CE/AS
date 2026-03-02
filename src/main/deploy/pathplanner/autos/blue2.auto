@@ -1,0 +1,37 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "blue2"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "Shoot8"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "blue2and"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "IntakeOn"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

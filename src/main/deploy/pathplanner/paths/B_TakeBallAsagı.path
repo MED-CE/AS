@@ -1,0 +1,98 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 2.5110333333333337,
+        "y": 4.034999999999999
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.1834,
+        "y": 4.034999999999999
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.017744444444445,
+        "y": 7.581977777777778
+      },
+      "prevControl": {
+        "x": 2.7682570793160863,
+        "y": 7.59797948522758
+      },
+      "nextControl": {
+        "x": 3.428439744796349,
+        "y": 7.555636459675924
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.837566666666667,
+        "y": 7.581977777777778
+      },
+      "prevControl": {
+        "x": 6.501181533371181,
+        "y": 7.83811815093849
+      },
+      "nextControl": {
+        "x": 7.137913206731556,
+        "y": 7.353278982155999
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.734055555555555,
+        "y": 5.847466666666667
+      },
+      "prevControl": {
+        "x": 7.259317220879987,
+        "y": 6.917795247884317
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "T",
+      "waypointRelativePos": 2.1442446043164995,
+      "endWaypointRelativePos": 3.0,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "IntakeOn"
+        }
+      }
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 1.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 180.0,
+    "maxAngularAcceleration": 270.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}
